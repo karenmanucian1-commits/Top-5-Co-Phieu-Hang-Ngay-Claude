@@ -1,11 +1,11 @@
-2026-12-03 11:35:31,000 INFO Tổng số mã: 1517
-2026-12-03 11:35:32,596 INFO Nguồn dữ liệu giá cho lượt chạy này: Vietcap
-2026-12-03 11:35:33,206 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
-2026-12-03 11:35:33,217 INFO Dùng danh sách thanh khoản đã lưu: tải giá 228 mã
-2026-12-03 11:36:03,175 INFO Đã tải giá 50/228 mã từ Vietcap (lỗi 0, 30s)
-2026-12-03 11:36:33,983 INFO Đã tải giá 100/228 mã từ Vietcap (lỗi 0, 61s)
-2026-12-03 11:37:04,582 INFO Đã tải giá 150/228 mã từ Vietcap (lỗi 0, 91s)
-2026-12-03 11:37:34,923 INFO Đã tải giá 200/228 mã từ Vietcap (lỗi 0, 122s)
-2026-12-03 11:37:51,404 INFO Đã tải giá 228/228 mã từ Vietcap (lỗi 0, 138s)
-2026-12-03 11:37:51,425 INFO Tải được giá 228 mã
-2026-12-03 11:37:52,866 INFO Thanh khoản: 181 | Xu hướng tăng: 36
+2026-12-04 06:00:45,171 INFO Tổng số mã: 1517
+2026-12-04 06:00:46,795 INFO Nguồn dữ liệu giá cho lượt chạy này: Vietcap
+2026-12-04 06:00:47,411 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2026-12-04 06:00:47,416 INFO Dùng danh sách thanh khoản đã lưu: tải giá 228 mã
+2026-12-04 06:01:16,987 INFO Đã tải giá 50/228 mã từ Vietcap (lỗi 0, 30s)
+2026-12-04 06:01:46,508 INFO Đã tải giá 100/228 mã từ Vietcap (lỗi 0, 59s)
+2026-12-04 06:02:16,129 INFO Đã tải giá 150/228 mã từ Vietcap (lỗi 0, 89s)
+2026-12-04 06:02:45,752 INFO Đã tải giá 200/228 mã từ Vietcap (lỗi 0, 118s)
+2026-12-04 06:03:02,494 INFO Đã tải giá 228/228 mã từ Vietcap (lỗi 0, 135s)
+2026-12-04 06:03:02,509 INFO Tải được giá 228 mã
+2026-12-04 06:03:03,348 INFO Thanh khoản: 178 | Xu hướng tăng: 36
