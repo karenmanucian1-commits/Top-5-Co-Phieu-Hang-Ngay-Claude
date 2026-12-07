@@ -341,3 +341,4 @@ run_date,session,rank,symbol,price,entry,stop,t1,status,priority,final_score
 2026-12-07,SANG,1,VGS,19.1,19.1,18.36,20.5,MUA,1,77.5
 2026-12-07,SANG,2,VCP,30.2,30.2,28.09,34.73,MUA,0,74.7
 2026-12-07,SANG,3,CTD,67.1,67.1,63.88,72.9,MUA,0,59.1
+2026-12-07,CHIEU,1,CTD,66.8,66.8,63.87,72.9,MUA,1,58.9
