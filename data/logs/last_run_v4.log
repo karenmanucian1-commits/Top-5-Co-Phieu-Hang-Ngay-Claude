@@ -1,2 +1,13 @@
-2026-12-08 11:38:04,614 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 2s)
-2026-12-08 11:38:04,615 INFO Lượt trong phiên – V4 chỉ chạy lượt 6:00 (dữ liệu đóng cửa). Bỏ qua.
+2026-12-09 06:04:24,152 INFO Đã tải giá 1/1 mã từ KBS (lỗi 0, 2s)
+2026-12-09 06:04:31,697 WARNING Vietcap lỗi danh sách mã (Gọi API thất bại: https://trading.vietcap.com.vn/api/price/symbols/getAll -> 400) -> dùng bản đã lưu (1516 mã)
+2026-12-09 06:04:38,608 WARNING Không lấy được phân ngành từ Vietcap: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/se
+2026-12-09 06:04:38,610 WARNING Dùng phân ngành đã lưu (2135 mã)
+2026-12-09 06:04:39,559 INFO Đã tải giá 1/1 mã từ KBS (lỗi 0, 1s)
+2026-12-09 06:04:39,570 INFO Dùng lại giá đã tải (KBS): 227 mã, cần tải thêm 1 mã
+2026-12-09 06:04:40,079 INFO Đã tải giá 1/1 mã từ KBS (lỗi 1, 1s)
+2026-12-09 06:04:40,079 INFO Thử lại 1 mã lỗi: ITA
+2026-12-09 06:04:40,332 WARNING Thiếu dữ liệu 1 mã: ITA
+2026-12-09 06:04:40,351 INFO Tải giá 227 mã
+2026-12-09 06:04:40,990 INFO Qua lọc thanh khoản: 177 mã
+2026-12-09 06:04:42,019 INFO Đã tải giá 1/1 mã từ KBS (lỗi 0, 1s)
+2026-12-09 06:04:42,021 INFO Không có tín hiệu – không gửi Telegram
