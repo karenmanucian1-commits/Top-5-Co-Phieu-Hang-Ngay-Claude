@@ -1,2 +1,7 @@
-2026-12-10 11:37:42,926 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
-2026-12-10 11:37:42,926 INFO Lượt trong phiên – V4 chỉ chạy lượt 6:00 (dữ liệu đóng cửa). Bỏ qua.
+2026-12-11 06:04:12,748 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 2s)
+2026-12-11 06:04:16,933 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2026-12-11 06:04:16,972 INFO Dùng lại giá đã tải (Vietcap): 226 mã, cần tải thêm 0 mã
+2026-12-11 06:04:16,998 INFO Tải giá 226 mã
+2026-12-11 06:04:17,671 INFO Qua lọc thanh khoản: 175 mã
+2026-12-11 06:04:18,522 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2026-12-11 06:04:18,524 INFO Không có tín hiệu – không gửi Telegram
