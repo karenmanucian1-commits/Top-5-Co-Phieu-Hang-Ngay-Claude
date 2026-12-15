@@ -1,10 +1,4 @@
-2026-12-15 11:39:13,140 WARNING Vietcap lỗi danh sách mã (Gọi API thất bại: https://trading.vietcap.com.vn/api/price/symbols/getAll -> 400) -> dùng bản đã lưu (1516 mã)
-2026-12-15 11:39:21,538 WARNING Không lấy được phân ngành từ Vietcap: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/se
-2026-12-15 11:39:21,542 WARNING Dùng phân ngành đã lưu (2136 mã)
-2026-12-15 11:39:23,548 INFO Đã tải giá 1/1 mã từ KBS (lỗi 0, 2s)
-2026-12-15 11:39:23,571 INFO Dùng lại giá đã tải (KBS): 225 mã, cần tải thêm 1 mã
-2026-12-15 11:39:24,100 INFO Đã tải giá 1/1 mã từ KBS (lỗi 1, 1s)
-2026-12-15 11:39:24,101 INFO Thử lại 1 mã lỗi: ITA
-2026-12-15 11:39:24,358 WARNING Thiếu dữ liệu 1 mã: ITA
-2026-12-15 11:39:24,389 INFO Tải giá 225 mã
-2026-12-15 11:39:25,647 INFO Qua lọc thanh khoản: 174 mã
+2026-12-16 06:02:51,373 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2026-12-16 06:02:51,391 INFO Dùng lại giá đã tải (Vietcap): 226 mã, cần tải thêm 0 mã
+2026-12-16 06:02:51,433 INFO Tải giá 226 mã
+2026-12-16 06:02:52,233 INFO Qua lọc thanh khoản: 174 mã
