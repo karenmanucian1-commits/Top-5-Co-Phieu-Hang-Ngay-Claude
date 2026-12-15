@@ -1,11 +1,467 @@
-2026-12-15 06:00:43,877 INFO Tổng số mã: 1516
-2026-12-15 06:00:45,061 INFO Nguồn dữ liệu giá cho lượt chạy này: Vietcap
-2026-12-15 06:00:45,572 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
-2026-12-15 06:00:45,578 INFO Dùng danh sách thanh khoản đã lưu: tải giá 226 mã
-2026-12-15 06:01:10,777 INFO Đã tải giá 50/226 mã từ Vietcap (lỗi 0, 25s)
-2026-12-15 06:01:36,021 INFO Đã tải giá 100/226 mã từ Vietcap (lỗi 0, 50s)
-2026-12-15 06:02:01,750 INFO Đã tải giá 150/226 mã từ Vietcap (lỗi 0, 76s)
-2026-12-15 06:02:26,991 INFO Đã tải giá 200/226 mã từ Vietcap (lỗi 0, 101s)
-2026-12-15 06:02:40,108 INFO Đã tải giá 226/226 mã từ Vietcap (lỗi 0, 115s)
-2026-12-15 06:02:40,123 INFO Tải được giá 226 mã
-2026-12-15 06:02:41,209 INFO Thanh khoản: 174 | Xu hướng tăng: 34
+2026-12-15 11:35:35,361 WARNING Vietcap lỗi danh sách mã (Gọi API thất bại: https://trading.vietcap.com.vn/api/price/symbols/getAll -> 400) -> dùng bản đã lưu (1516 mã)
+2026-12-15 11:35:43,599 WARNING Không lấy được phân ngành từ Vietcap: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/se
+2026-12-15 11:35:43,602 WARNING Dùng phân ngành đã lưu (2136 mã)
+2026-12-15 11:35:43,603 INFO Tổng số mã: 1516
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+2026-12-15 11:36:01,986 WARNING Vietcap chỉ trả lời 0/5 mã thử, KBS 5/5
+2026-12-15 11:36:01,986 INFO Nguồn dữ liệu giá cho lượt chạy này: KBS
+2026-12-15 11:36:02,756 INFO Đã tải giá 1/1 mã từ KBS (lỗi 0, 1s)
+2026-12-15 11:36:02,763 INFO Dùng danh sách thanh khoản đã lưu: tải giá 226 mã
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+2026-12-15 11:36:41,728 INFO Đã tải giá 50/226 mã từ KBS (lỗi 0, 39s)
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+2026-12-15 11:37:21,975 INFO Đã tải giá 100/226 mã từ KBS (lỗi 1, 79s)
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+2026-12-15 11:38:00,354 INFO Đã tải giá 150/226 mã từ KBS (lỗi 1, 118s)
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+2026-12-15 11:38:39,379 INFO Đã tải giá 200/226 mã từ KBS (lỗi 1, 157s)
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py:239: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.tz_localize(None).dt.normalize()
+2026-12-15 11:38:59,772 INFO Đã tải giá 226/226 mã từ KBS (lỗi 1, 177s)
+2026-12-15 11:38:59,772 INFO Thử lại 1 mã lỗi: ITA
+2026-12-15 11:39:00,048 WARNING Thiếu dữ liệu 1 mã: ITA
+2026-12-15 11:39:00,060 INFO Tải được giá 225 mã
+2026-12-15 11:39:01,328 INFO Thanh khoản: 174 | Xu hướng tăng: 33
