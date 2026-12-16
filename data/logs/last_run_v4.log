@@ -1,2 +1,7 @@
-2026-12-16 11:37:49,153 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
-2026-12-16 11:37:49,154 INFO Lượt trong phiên – V4 chỉ chạy lượt 6:00 (dữ liệu đóng cửa). Bỏ qua.
+2026-12-17 06:16:35,557 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2026-12-17 06:16:38,523 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2026-12-17 06:16:38,650 INFO Dùng lại giá đã tải (Vietcap): 230 mã, cần tải thêm 0 mã
+2026-12-17 06:16:38,890 INFO Tải giá 230 mã
+2026-12-17 06:16:39,699 INFO Qua lọc thanh khoản: 173 mã
+2026-12-17 06:16:40,664 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2026-12-17 06:16:40,666 INFO Mã đạt luật V4: 2 ['FRT', 'VIC']
