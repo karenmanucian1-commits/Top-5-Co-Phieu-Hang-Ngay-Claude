@@ -1,11 +1,52 @@
-2026-12-18 11:35:30,268 INFO Tổng số mã: 1516
-2026-12-18 11:35:31,579 INFO Nguồn dữ liệu giá cho lượt chạy này: Vietcap
-2026-12-18 11:35:32,130 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
-2026-12-18 11:35:32,135 INFO Dùng danh sách thanh khoản đã lưu: tải giá 230 mã
-2026-12-18 11:35:58,783 INFO Đã tải giá 50/230 mã từ Vietcap (lỗi 0, 27s)
-2026-12-18 11:36:25,487 INFO Đã tải giá 100/230 mã từ Vietcap (lỗi 0, 53s)
-2026-12-18 11:36:52,236 INFO Đã tải giá 150/230 mã từ Vietcap (lỗi 0, 80s)
-2026-12-18 11:37:18,870 INFO Đã tải giá 200/230 mã từ Vietcap (lỗi 0, 107s)
-2026-12-18 11:37:34,949 INFO Đã tải giá 230/230 mã từ Vietcap (lỗi 0, 123s)
-2026-12-18 11:37:34,965 INFO Tải được giá 230 mã
-2026-12-18 11:37:35,831 INFO Thanh khoản: 175 | Xu hướng tăng: 40
+2026-12-21 06:00:45,549 WARNING Vietcap lỗi danh sách mã (Gọi API thất bại: https://trading.vietcap.com.vn/api/price/symbols/getAll -> 400) -> dùng bản đã lưu (1516 mã)
+2026-12-21 06:00:53,327 WARNING Không lấy được phân ngành từ Vietcap: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/se
+2026-12-21 06:00:53,330 WARNING Dùng phân ngành đã lưu (2137 mã)
+2026-12-21 06:00:53,331 INFO Tổng số mã: 1516
+2026-12-21 06:01:07,937 WARNING Vietcap chỉ trả lời 0/5 mã thử, KBS 5/5
+2026-12-21 06:01:07,937 INFO Nguồn dữ liệu giá cho lượt chạy này: KBS
+2026-12-21 06:01:08,696 INFO Đã tải giá 1/1 mã từ KBS (lỗi 0, 1s)
+2026-12-21 06:01:08,703 INFO Dùng danh sách thanh khoản đã lưu: tải giá 230 mã
+2026-12-21 06:01:47,992 INFO Đã tải giá 50/230 mã từ KBS (lỗi 0, 39s)
+2026-12-21 06:02:28,856 INFO Đã tải giá 100/230 mã từ KBS (lỗi 1, 80s)
+2026-12-21 06:03:08,417 INFO Đã tải giá 150/230 mã từ KBS (lỗi 1, 120s)
+2026-12-21 06:03:49,059 INFO Đã tải giá 200/230 mã từ KBS (lỗi 1, 160s)
+2026-12-21 06:04:12,759 INFO Đã tải giá 230/230 mã từ KBS (lỗi 1, 184s)
+2026-12-21 06:04:12,760 INFO Thử lại 1 mã lỗi: ITA
+2026-12-21 06:04:13,030 WARNING Thiếu dữ liệu 1 mã: ITA
+2026-12-21 06:04:13,044 INFO Tải được giá 229 mã
+2026-12-21 06:04:14,328 INFO Thanh khoản: 174 | Xu hướng tăng: 35
+2026-12-21 06:04:22,058 WARNING Không lấy được BCTC NVB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/NVB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/NVB/statistics-financial
+2026-12-21 06:04:28,767 WARNING Không lấy được BCTC ABB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/ABB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/ABB/statistics-financial
+2026-12-21 06:04:35,241 WARNING Không lấy được BCTC BFC: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/BFC/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/BFC/statistics-financial
+2026-12-21 06:04:41,711 WARNING Không lấy được BCTC SHI: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/SHI/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/SHI/statistics-financial
+2026-12-21 06:04:48,181 WARNING Không lấy được BCTC VAB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VAB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VAB/statistics-financial
+2026-12-21 06:04:54,650 WARNING Không lấy được BCTC NAF: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/NAF/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/NAF/statistics-financial
+2026-12-21 06:05:01,252 WARNING Không lấy được BCTC AAS: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/AAS/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/AAS/statistics-financial
+2026-12-21 06:05:07,727 WARNING Không lấy được BCTC PET: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/PET/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/PET/statistics-financial
+2026-12-21 06:05:14,197 WARNING Không lấy được BCTC VPI: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VPI/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VPI/statistics-financial
+2026-12-21 06:05:20,667 WARNING Không lấy được BCTC KLB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/KLB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/KLB/statistics-financial
+2026-12-21 06:05:27,241 WARNING Không lấy được BCTC MSB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/MSB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/MSB/statistics-financial
+2026-12-21 06:05:33,742 WARNING Không lấy được BCTC TCO: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/TCO/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/TCO/statistics-financial
+2026-12-21 06:05:40,215 WARNING Không lấy được BCTC NTP: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/NTP/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/NTP/statistics-financial
+2026-12-21 06:05:46,687 WARNING Không lấy được BCTC HNM: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/HNM/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/HNM/statistics-financial
+2026-12-21 06:05:53,159 WARNING Không lấy được BCTC CMG: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/CMG/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/CMG/statistics-financial
+2026-12-21 06:05:59,629 WARNING Không lấy được BCTC VCP: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VCP/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VCP/statistics-financial
+2026-12-21 06:06:06,132 WARNING Không lấy được BCTC QNS: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/QNS/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/QNS/statistics-financial
+2026-12-21 06:06:12,603 WARNING Không lấy được BCTC DGC: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/DGC/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/DGC/statistics-financial
+2026-12-21 06:06:19,078 WARNING Không lấy được BCTC VGS: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VGS/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VGS/statistics-financial
+2026-12-21 06:06:25,550 WARNING Không lấy được BCTC PC1: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/PC1/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/PC1/statistics-financial
+2026-12-21 06:06:32,108 WARNING Không lấy được BCTC CSV: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/CSV/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/CSV/statistics-financial
+2026-12-21 06:06:38,611 WARNING Không lấy được BCTC ANV: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/ANV/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/ANV/statistics-financial
+2026-12-21 06:06:45,081 WARNING Không lấy được BCTC TLG: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/TLG/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/TLG/statistics-financial
+2026-12-21 06:06:51,548 WARNING Không lấy được BCTC BVB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/BVB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/BVB/statistics-financial
+2026-12-21 06:06:58,018 WARNING Không lấy được BCTC VIC: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VIC/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/VIC/statistics-financial
+2026-12-21 06:07:04,486 WARNING Không lấy được BCTC FRT: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/FRT/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/FRT/statistics-financial
+2026-12-21 06:07:11,121 WARNING Không lấy được BCTC BAF: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/BAF/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/BAF/statistics-financial
+2026-12-21 06:07:17,588 WARNING Không lấy được BCTC IDC: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/IDC/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/IDC/statistics-financial
+2026-12-21 06:07:24,062 WARNING Không lấy được BCTC STB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/STB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/STB/statistics-financial
+2026-12-21 06:07:30,629 WARNING Không lấy được BCTC HVN: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/HVN/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/HVN/statistics-financial
+2026-12-21 06:07:37,100 WARNING Không lấy được BCTC POW: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/POW/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/POW/statistics-financial
+2026-12-21 06:07:43,615 WARNING Không lấy được BCTC HDG: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/HDG/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/HDG/statistics-financial
+2026-12-21 06:07:50,086 WARNING Không lấy được BCTC TAL: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/TAL/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/TAL/statistics-financial
+2026-12-21 06:07:56,557 WARNING Không lấy được BCTC SAB: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/SAB/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/SAB/statistics-financial
+2026-12-21 06:08:03,028 WARNING Không lấy được BCTC CTI: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/CTI/statistics-financial -> 400 Client Error: Bad Request for url: https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/CTI/statistics-financial
