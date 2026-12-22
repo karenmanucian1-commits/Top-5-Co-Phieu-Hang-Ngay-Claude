@@ -1,11 +1,17 @@
-2026-12-22 06:00:42,647 INFO Tổng số mã: 1515
-2026-12-22 06:00:43,659 INFO Nguồn dữ liệu giá cho lượt chạy này: Vietcap
-2026-12-22 06:00:44,133 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 0s)
-2026-12-22 06:00:44,140 INFO Dùng danh sách thanh khoản đã lưu: tải giá 230 mã
-2026-12-22 06:01:07,770 INFO Đã tải giá 50/230 mã từ Vietcap (lỗi 0, 24s)
-2026-12-22 06:01:31,414 INFO Đã tải giá 100/230 mã từ Vietcap (lỗi 0, 47s)
-2026-12-22 06:01:54,986 INFO Đã tải giá 150/230 mã từ Vietcap (lỗi 0, 71s)
-2026-12-22 06:02:18,452 INFO Đã tải giá 200/230 mã từ Vietcap (lỗi 0, 94s)
-2026-12-22 06:02:32,623 INFO Đã tải giá 230/230 mã từ Vietcap (lỗi 0, 108s)
-2026-12-22 06:02:32,642 INFO Tải được giá 230 mã
-2026-12-22 06:02:33,990 INFO Thanh khoản: 174 | Xu hướng tăng: 28
+2026-12-22 11:35:39,184 WARNING Vietcap lỗi danh sách mã (Gọi API thất bại: https://trading.vietcap.com.vn/api/price/symbols/getAll -> 400) -> dùng bản đã lưu (1515 mã)
+2026-12-22 11:35:46,623 WARNING Không lấy được phân ngành từ Vietcap: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/se
+2026-12-22 11:35:46,626 WARNING Dùng phân ngành đã lưu (2137 mã)
+2026-12-22 11:35:46,627 INFO Tổng số mã: 1515
+2026-12-22 11:35:59,838 WARNING Vietcap chỉ trả lời 0/5 mã thử, KBS 5/5
+2026-12-22 11:35:59,838 INFO Nguồn dữ liệu giá cho lượt chạy này: KBS
+2026-12-22 11:36:00,494 INFO Đã tải giá 1/1 mã từ KBS (lỗi 0, 1s)
+2026-12-22 11:36:00,500 INFO Dùng danh sách thanh khoản đã lưu: tải giá 230 mã
+2026-12-22 11:36:33,205 INFO Đã tải giá 50/230 mã từ KBS (lỗi 0, 33s)
+2026-12-22 11:37:06,491 INFO Đã tải giá 100/230 mã từ KBS (lỗi 1, 66s)
+2026-12-22 11:37:39,869 INFO Đã tải giá 150/230 mã từ KBS (lỗi 1, 99s)
+2026-12-22 11:38:13,964 INFO Đã tải giá 200/230 mã từ KBS (lỗi 1, 133s)
+2026-12-22 11:38:33,638 INFO Đã tải giá 230/230 mã từ KBS (lỗi 1, 153s)
+2026-12-22 11:38:33,638 INFO Thử lại 1 mã lỗi: ITA
+2026-12-22 11:38:33,852 WARNING Thiếu dữ liệu 1 mã: ITA
+2026-12-22 11:38:33,866 INFO Tải được giá 229 mã
+2026-12-22 11:38:35,204 INFO Thanh khoản: 174 | Xu hướng tăng: 26
