@@ -1,11 +1,12 @@
-2026-12-28 11:35:34,666 INFO Tổng số mã: 1515
-2026-12-28 11:35:36,016 INFO Nguồn dữ liệu giá cho lượt chạy này: Vietcap
-2026-12-28 11:35:36,625 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
-2026-12-28 11:35:36,633 INFO Dùng danh sách thanh khoản đã lưu: tải giá 227 mã
-2026-12-28 11:36:03,511 INFO Đã tải giá 50/227 mã từ Vietcap (lỗi 0, 27s)
-2026-12-28 11:36:30,771 INFO Đã tải giá 100/227 mã từ Vietcap (lỗi 0, 54s)
-2026-12-28 11:36:57,650 INFO Đã tải giá 150/227 mã từ Vietcap (lỗi 0, 81s)
-2026-12-28 11:37:24,645 INFO Đã tải giá 200/227 mã từ Vietcap (lỗi 0, 108s)
-2026-12-28 11:37:39,210 INFO Đã tải giá 227/227 mã từ Vietcap (lỗi 0, 123s)
-2026-12-28 11:37:39,229 INFO Tải được giá 227 mã
-2026-12-28 11:37:40,657 INFO Thanh khoản: 169 | Xu hướng tăng: 21
+2026-12-29 06:00:37,006 INFO Tổng số mã: 1515
+2026-12-29 06:00:38,133 INFO Nguồn dữ liệu giá cho lượt chạy này: Vietcap
+2026-12-29 06:00:38,625 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 0s)
+2026-12-29 06:00:38,628 INFO Dùng danh sách thanh khoản đã lưu: tải giá 227 mã
+2026-12-29 06:01:16,677 INFO Đã tải giá 50/227 mã từ Vietcap (lỗi 1, 38s)
+2026-12-29 06:01:42,781 INFO Đã tải giá 100/227 mã từ Vietcap (lỗi 1, 64s)
+2026-12-29 06:02:08,666 INFO Đã tải giá 150/227 mã từ Vietcap (lỗi 1, 90s)
+2026-12-29 06:02:34,688 INFO Đã tải giá 200/227 mã từ Vietcap (lỗi 1, 116s)
+2026-12-29 06:02:48,672 INFO Đã tải giá 227/227 mã từ Vietcap (lỗi 1, 130s)
+2026-12-29 06:02:48,672 INFO Thử lại 1 mã lỗi: BAF
+2026-12-29 06:02:48,960 INFO Tải được giá 227 mã
+2026-12-29 06:02:49,588 INFO Thanh khoản: 170 | Xu hướng tăng: 21
