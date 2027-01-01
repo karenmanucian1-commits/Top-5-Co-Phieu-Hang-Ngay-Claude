@@ -1,17 +1,4 @@
-2027-01-01 06:01:48,973 WARNING Vietcap lỗi danh sách mã (Gọi API thất bại: https://trading.vietcap.com.vn/api/price/symbols/getAll -> 400) -> dùng bản đã lưu (1515 mã)
-2027-01-01 06:01:56,287 WARNING Không lấy được phân ngành từ Vietcap: Gọi API thất bại: https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/se
-2027-01-01 06:01:56,291 WARNING Dùng phân ngành đã lưu (2140 mã)
-2027-01-01 06:02:48,602 WARNING Vietcap chỉ trả lời 0/5 mã thử, KBS 0/5
-2027-01-01 06:02:48,602 ERROR Bot V2 lỗi
-Traceback (most recent call last):
-  File "/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/main_v2.py", line 350, in main
-    run(dry=a.dry)
-  File "/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/main_v2.py", line 99, in run
-    idx_df = client.get_ohlc([config.INDEX_SYMBOL])[config.INDEX_SYMBOL]
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py", line 329, in get_ohlc
-    src = choose_source(bars)
-          ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Top-5-Co-Phieu-Hang-Ngay-Claude/Top-5-Co-Phieu-Hang-Ngay-Claude/vci_client.py", line 283, in choose_source
-    raise RuntimeError("Cả Vietcap và KBS đều không phản hồi – thử lại sau.")
-RuntimeError: Cả Vietcap và KBS đều không phản hồi – thử lại sau.
+2027-01-01 11:37:38,405 INFO Đã tải giá 1/1 mã từ Vietcap (lỗi 0, 1s)
+2027-01-01 11:37:38,417 INFO Dùng lại giá đã tải (Vietcap): 226 mã, cần tải thêm 0 mã
+2027-01-01 11:37:38,451 INFO Tải giá 226 mã
+2027-01-01 11:37:39,087 INFO Qua lọc thanh khoản: 170 mã
